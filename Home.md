@@ -85,8 +85,8 @@ An overview of how you are going to implement this project goes here
 ## Additional Project Artifacts
 
 ### Product Personas
-[Persona 1]()
+[Dock Worker]()
 <br/>
-[Persona 2]()
+[Lawyer]()
 <br/> 
-[Persona 3]()
+[Executive Administrative Assisstant]()
