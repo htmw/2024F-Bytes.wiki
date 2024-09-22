@@ -16,14 +16,14 @@ Our project will be an AI-integrated web application to help users communicate a
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/66f6425b-7ab2-4aa0-8596-00fc0b4450f5" width="250"><br />Kaali Lovell(<a href="mailto:student pace email id">kl18422n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/2c008ba9-e42b-4c0e-8791-e1abe871470a" width="250"><br />Tanvi Prakash Gavali(<a href="mailto:student pace email id">tg17504n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/c7125c64-8e26-4ced-92e5-fef84939edb7" width="250"><br />Rakesh Tirumala(<a href="mailto:student pace email id">rt33583n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/66f6425b-7ab2-4aa0-8596-00fc0b4450f5" width="250"><br />Kaali Lovell (<a href="mailto:student pace email id">kl18422n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/2c008ba9-e42b-4c0e-8791-e1abe871470a" width="250"><br />Tanvi Prakash Gavali (<a href="mailto:student pace email id">tg17504n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/c7125c64-8e26-4ced-92e5-fef84939edb7" width="250"><br />Rakesh Tirumala (<a href="mailto:student pace email id">rt33583n@pace.edu</a>)</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Pavan Polireddy(<a href="mailto:student pace email id">jp04368n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/37012607-67c5-47a3-9df2-3c0c91fd0e72" width="250"><br />Steve St Fleur(<a href="mailto:student pace email id">ss79968n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/77fd48a1-c5f1-4ebe-9821-1450c5b6bb9e" width="250"><br />Venkat Sai Pallapu(<a href="mailto:student pace email id">vp36147n@pace.edu</a>)</td> 
+    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Pavan Polireddy (<a href="mailto:student pace email id">jp04368n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/37012607-67c5-47a3-9df2-3c0c91fd0e72" width="250"><br />Steve St. Fleur (<a href="mailto:student pace email id">ss79968n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/77fd48a1-c5f1-4ebe-9821-1450c5b6bb9e" width="250"><br />Venkat Sai Pallapu (<a href="mailto:student pace email id">vp36147n@pace.edu</a>)</td> 
   </tr>
 </table>
 
