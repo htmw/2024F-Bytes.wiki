@@ -16,7 +16,7 @@ Our project will be an AI-integrated web application to help users communicate a
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Kaali Lovell(<a href="mailto:student pace email id">kl18422n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="link to your team photo" width="250"><br />Kaali Lovell(<a href="mailto:student pace email id">kl18422n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Tanvi Prakash Gavali(<a href="mailto:student pace email id">tg17504n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Rakesh Tirumala(<a href="mailto:student pace email id">rt33583n@pace.edu</a>)</td>
   </tr>
