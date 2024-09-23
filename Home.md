@@ -45,13 +45,9 @@ An overview of how you are going to implement this project goes here
 
 ### Libraries
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" title="Vite" alt="Vite" width="120" height="120"/>&nbsp;
+<img src="https://github.com/user-attachments/assets/126311e5-daff-4258-b823-d4861814a98d" title="Hugging Face" alt="Hugging Face" width="120" height="120"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/materialui/materialui-original.svg" title="MaterialUi" alt="MaterialUi" width="120" height="120"/>&nbsp;
           
-
-
-
-### Databases
-
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-plain.svg" title="Firebase" alt="Firebase" width="120" height="120"/>&nbsp;
 
 ### Tools
 
@@ -59,6 +55,10 @@ An overview of how you are going to implement this project goes here
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" title="VSCode" alt="VSCode" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" title="Figma" alt="Figma" width="120" height="120"/>&nbsp;
 <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" title="Jira" alt="Jira" width="120" height="120"/>&nbsp;
+
+### Deployment
+
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-plain.svg" title="Firebase" alt="Firebase" width="120" height="120"/>&nbsp;
           
  
 ***
