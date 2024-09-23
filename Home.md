@@ -75,7 +75,7 @@ An overview of how you are going to implement this project goes here
 
 ### Sprint Burndown Charts and Completed Tasks
 
-1. [Sprint 0 Completed Tasks]()
+1. [Sprint 0 Completed Tasks](https://github.com/user-attachments/assets/fe1d40be-4b16-42ac-99fb-49d3432bb111)
 
 ### Team Working Agreement
 
