@@ -68,9 +68,9 @@ An overview of how you are going to implement this project goes here
 
 
 ### Presentations (Sprint Reviews)
-1. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=M4Yp9ZFU2RU) 
-<br />1a. [View Deliverable 0 Presentation Slides as PDF]()
-<br />1b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
+1. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=M4Yp9ZFU2RU)
+<br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/user-attachments/files/17103759/CS691_Capstone_Sprint0.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/user-attachments/files/17103731/CS691_Capstone_Sprint0.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 
 ### Sprint Burndown Charts and Completed Tasks
