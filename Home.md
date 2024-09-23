@@ -21,7 +21,7 @@ Our project will be an AI-integrated web application to help users communicate a
     <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/c7125c64-8e26-4ced-92e5-fef84939edb7" width="250"><br />Rakesh Tirumala (<a href="mailto:student pace email id">rt33583n@pace.edu</a>)</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="Link to your teammate photo on github" width="250"><br />Pavan Polireddy (<a href="mailto:student pace email id">jp04368n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/85a03726-5e5b-451f-acef-9ccb7847b8a9" width="250"><br />Pavan Polireddy (<a href="mailto:student pace email id">jp04368n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/37012607-67c5-47a3-9df2-3c0c91fd0e72" width="250"><br />Steve St. Fleur (<a href="mailto:student pace email id">ss79968n@pace.edu</a>)</td>
     <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/77fd48a1-c5f1-4ebe-9821-1450c5b6bb9e" width="250"><br />Venkat Sai Pallapu (<a href="mailto:student pace email id">vp36147n@pace.edu</a>)</td> 
   </tr>
