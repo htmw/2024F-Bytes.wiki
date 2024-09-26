@@ -77,10 +77,13 @@ An overview of how you are going to implement this project goes here
 
 
 ## Sprint Burndown Charts and Completed Tasks
+### Sprint 0
 
 1. [Sprint 0 Completed Tasks](https://github.com/user-attachments/assets/fe1d40be-4b16-42ac-99fb-49d3432bb111)
 
 ## Retrospectives
+### Sprint 0
+
 1. [Watch Deliverable 0 Retrospective Video](https://www.youtube.com/watch?v=M4Yp9ZFU2RU)
 
 ## Team Working Agreement
