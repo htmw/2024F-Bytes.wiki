@@ -71,7 +71,7 @@ An overview of how you are going to implement this project goes here
 
 ## Presentations (Sprint Reviews)
 ### Sprint 0
-1. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=VNU-7j64LG8) | [Click here to download mp4 file]()
+1. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=VNU-7j64LG8) <!--| [Click here to download mp4 file]()-->
 <br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/user-attachments/files/17103759/CS691_Capstone_Sprint0.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/user-attachments/files/17103731/CS691_Capstone_Sprint0.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
@@ -84,7 +84,7 @@ An overview of how you are going to implement this project goes here
 ## Retrospectives
 ### Sprint 0
 
-1. [Watch Deliverable 0 Retrospective Video](https://www.youtube.com/watch?v=M4Yp9ZFU2RU)
+1. [Watch Deliverable 0 Retrospective Video](https://www.youtube.com/watch?v=M4Yp9ZFU2RU) <!--| [Click here to download mp4 file]()-->
 
 ## Team Working Agreement
 
