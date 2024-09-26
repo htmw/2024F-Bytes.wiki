@@ -66,24 +66,24 @@ An overview of how you are going to implement this project goes here
  
 ***
 
-## CS691 - Fall 2024 Deliverables
+# CS691 - Fall 2024 Deliverables
 
 
-### Presentations (Sprint Reviews)
+## Presentations (Sprint Reviews)
 ### Sprint 0
 1. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=VNU-7j64LG8) | [Click here to download mp4 file]()
 <br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/user-attachments/files/17103759/CS691_Capstone_Sprint0.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/user-attachments/files/17103731/CS691_Capstone_Sprint0.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 
-### Sprint Burndown Charts and Completed Tasks
+## Sprint Burndown Charts and Completed Tasks
 
 1. [Sprint 0 Completed Tasks](https://github.com/user-attachments/assets/fe1d40be-4b16-42ac-99fb-49d3432bb111)
 
-### Retrospectives
+## Retrospectives
 1. [Watch Deliverable 0 Retrospective Video](https://www.youtube.com/watch?v=M4Yp9ZFU2RU)
 
-### Team Working Agreement
+## Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/user-attachments/files/17091596/CS.691-.Team.Agreement.pdf) | <a id="raw-url" href="https://github.com/user-attachments/files/17091600/CS.691-.Team.Agreement.docx">Download Team Working Agreement as Word Document</a>
 
