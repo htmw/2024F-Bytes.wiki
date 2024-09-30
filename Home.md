@@ -82,6 +82,8 @@ An overview of how you are going to implement this project goes here
 1. [Watch Deliverable 1 Presentation Video]() | [Click here to download mp4 file]()
 <br />1a. [View Deliverable 1 Presentation Slides as PDF]()
 <br />1b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
+<br />1c. [Watch Sprint 1 Demo]() | [Click here to download mp4 file]()
+<br />1d. [Sprint 1 Front-End Source Code]() | [Sprint 1 Back-End Source Code]()
 
 ***
 
@@ -92,7 +94,7 @@ An overview of how you are going to implement this project goes here
 
 ### Sprint 1
 
-1. [Sprint 1 Completed Tasks]()
+1. [Sprint 1 Burndown Chart]() | [Sprint 1 Completed Tasks]() 
 
 ***
 
