@@ -4,9 +4,11 @@ Welcome to the 2024F-Bytes wiki!
 ![](https://github.com/htmw/2024F-Bytes/blob/main/Images/Logos/SpeakEZ%20Logo.jpg)
 
 Live Website: Coming Soon.
+<br/>
+Team email: Coming Soon.
 ***
 
-## Project Description
+# Project Description
 
 Our project will be an AI-integrated web application to help users communicate across different languages. The application will have a user friendly interface, allowing users to either upload pre-recorded audio files or use live recordings to generate accurate transcriptions in any desired language. To achieve this, we are integrating advanced AI models, capable of understanding the input language and seamlessly translating it into the required language. The application will be accessible from all devices. We aim to break down language barriers and facilitate effortless communication across cultures and regions.
 
@@ -14,7 +16,7 @@ Our project will be an AI-integrated web application to help users communicate a
 
 ***
 
-## Team Members
+# Team Members
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
@@ -31,38 +33,39 @@ Our project will be an AI-integrated web application to help users communicate a
 
 ***
 
-## Project Design
+# Project Design
+## Brainstorming Design
 
 An overview of how you are going to implement this project goes here
 
 ***
 
-### Programming Languages and Frameworks
+# Languages and Tools
+## Programming Languages and Frameworks
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" title="HTML5" alt="HTML5" width="120" height="120"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" title="CSS" alt="CSS" width="120" height="120"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="120" height="120"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" title="React" alt="React" width="120" height="120"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" title="HTML5" alt="HTML5" width="120" height="120"/>HTML5
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" title="CSS" alt="CSS" width="120" height="120"/>CSS;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="120" height="120"/>Javascript;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" title="React" alt="React" width="120" height="120"/>React;
 
 
-### Libraries
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" title="Vite" alt="Vite" width="120" height="120"/>&nbsp;
-<img src="https://github.com/user-attachments/assets/126311e5-daff-4258-b823-d4861814a98d" title="Hugging Face" alt="Hugging Face" width="120" height="120"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/materialui/materialui-original.svg" title="MaterialUi" alt="MaterialUi" width="120" height="120"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" title="Tailwind CSS" alt="Tailwind CSS" width="120" height="120"/>&nbsp;
+## Libraries
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vitejs/vitejs-original.svg" title="Vite" alt="Vite" width="120" height="120"/>Vite;
+<img src="https://github.com/user-attachments/assets/126311e5-daff-4258-b823-d4861814a98d" title="Hugging Face" alt="Hugging Face" width="120" height="120"/>Hugging Face;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/materialui/materialui-original.svg" title="MaterialUi" alt="MaterialUi" width="120" height="120"/>MaterialUi;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg" title="Tailwind CSS" alt="Tailwind CSS" width="120" height="120"/>Tailwind CSS;
           
 
-### Tools
+## Tools
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" title="GitHub" alt="GitHub" width="120" height="120"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" title="VSCode" alt="VSCode" width="120" height="120"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" title="Figma" alt="Figma" width="120" height="120"/>&nbsp;
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" title="Jira" alt="Jira" width="120" height="120"/>&nbsp;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" title="GitHub" alt="GitHub" width="120" height="120"/>Github;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/vscode/vscode-original.svg" title="VSCode" alt="VSCode" width="120" height="120"/>VSCode;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/figma/figma-original.svg" title="Figma" alt="Figma" width="120" height="120"/>Figma;
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jira/jira-original.svg" title="Jira" alt="Jira" width="120" height="120"/>Jira;
 
-### Deployment
+## Deployment
 
-<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-plain.svg" title="Firebase" alt="Firebase" width="120" height="120"/>&nbsp;
-          
+<img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-plain.svg" title="Firebase" alt="Firebase" width="120" height="120"/>Firebase;        
  
 ***
 
@@ -75,30 +78,72 @@ An overview of how you are going to implement this project goes here
 <br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-Bytes/raw/main/Documents/PowerPoint_Presentations/SpeakEZ%20Deliverable%200%20Presentation.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024F-Bytes/raw/main/Documents/PowerPoint_Presentations/SpeakEZ%20Deliverable%200%20Presentation.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
+### Sprint 1
+1. [Watch Deliverable 1 Presentation Video]() | [Click here to download mp4 file]()
+<br />1a. [View Deliverable 1 Presentation Slides as PDF]()
+<br />1b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
+
+***
 
 ## Sprint Burndown Charts and Completed Tasks
 ### Sprint 0
 
 1. [Sprint 0 Completed Tasks](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Completed_Tasks/SpeakEZ%20Sprint%200%20Completed%20Tasks.jpg)
 
+### Sprint 1
+
+1. [Sprint 1 Completed Tasks]()
+
+***
+
 ## Retrospectives
 ### Sprint 0
 
 1. [Watch Deliverable 0 Retrospective Video](https://www.youtube.com/watch?v=M4Yp9ZFU2RU) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bytes/raw/main/Videos/Retrospectives/SpeakEZ%20Deliverable%200%20Retrospective.mp4)
 
+### Sprint 1
+
+1. [Watch Deliverable 1 Retrospective Video]() | [Click here to download mp4 file]()
+
+***
+
 ## Team Working Agreement
 
 [Team Working Agreement as PDF](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Team_Agreement/SpeakEZ%20Team%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bytes/raw/main/Documents/Team_Agreement/SpeakEZ%20Team%20Agreement.docx">Download Team Working Agreement as Word Document</a>
 
+***
+## Diagrams
+[Conceptual Architecture Diagram]()
+<br/>
+[Sequence Diagram]()
+<br/>
+[Context Diagram]()
+<br/>
+[ER Diagram]()
+<br/>
+[State Diagram]()
+<br/>
+[Class Diagram]()
 
 ***
 
+# Additional Project Artifacts
 
-## Additional Project Artifacts
-
-### Product Personas
+## Product Personas
 [Dock Worker](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Personas/Dock%20Worker%20Persona.png)
 <br/>
 [Lawyer](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Personas/Lawyer%20Persona.png)
 <br/> 
 [Executive Administrative Assisstant](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Personas/Assisstant%20Persona.png)
+
+## User Stories
+### Sprint 1
+[View User Stories Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories as Excel Workbook</a>
+
+## Acceptance Criteria
+### Sprint 1
+[View Acceptance Criteria as PDF]() | <a id="raw-url" href="">Download Acceptance Criteria as Excel Workbook</a>
+
+## Application Test Cases
+### Sprint 1
+[View Application Test Cases as PDF]() | <a id="raw-url" href="">Download Application Test Cases as Excel Workbook</a>
