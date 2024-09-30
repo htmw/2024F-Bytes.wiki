@@ -97,8 +97,8 @@ An overview of how you are going to implement this project goes here
 ## Additional Project Artifacts
 
 ### Product Personas
-[Dock Worker](https://github.com/user-attachments/assets/7f31ca76-28fd-4c45-93f5-ab3f7e09f2aa)
+[Dock Worker](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Personas/Dock%20Worker%20Persona.png)
 <br/>
-[Lawyer](https://github.com/user-attachments/assets/5a3c8626-eb4f-4fa5-8200-51b7f6e6eea3)
+[Lawyer](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Personas/Lawyer%20Persona.png)
 <br/> 
-[Executive Administrative Assisstant](https://github.com/user-attachments/assets/5e25391b-578c-4e89-947b-9226625b98d5)
+[Executive Administrative Assisstant](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Personas/Assisstant%20Persona.png)
