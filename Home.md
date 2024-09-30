@@ -1,7 +1,7 @@
 Welcome to the 2024F-Bytes wiki!
 
 # SpeakEZ - Pace University Capstone Project
-![WhatsApp Image 2024-09-21 at 21 09 08_fb658c53](https://github.com/user-attachments/assets/911a6f86-4b53-4e3a-97ab-cd3d6168973f)
+![](https://github.com/htmw/2024F-Bytes/blob/main/Images/Logos/SpeakEZ%20Logo.jpg)
 
 Live Website: Coming Soon.
 ***
@@ -10,7 +10,7 @@ Live Website: Coming Soon.
 
 Our project will be an AI-integrated web application to help users communicate across different languages. The application will have a user friendly interface, allowing users to either upload pre-recorded audio files or use live recordings to generate accurate transcriptions in any desired language. To achieve this, we are integrating advanced AI models, capable of understanding the input language and seamlessly translating it into the required language. The application will be accessible from all devices. We aim to break down language barriers and facilitate effortless communication across cultures and regions.
 
-[Project Description as PDF](https://github.com/user-attachments/files/17156181/Project.Description.pdf) | <a id="raw-url" href="https://github.com/user-attachments/files/17156164/Project.Description.docx">Download Project Description as Word Document</a>
+[Project Description as PDF](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Project_Description/SpeakEZ%20Project%20Description.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bytes/raw/main/Documents/Project_Description/SpeakEZ%20Project%20Description.docx">Download Project Description as Word Document</a>
 
 ***
 
@@ -18,14 +18,14 @@ Our project will be an AI-integrated web application to help users communicate a
 
 <table style="width:100%" border="0" cellspacing="0" cellpadding="0">
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/66f6425b-7ab2-4aa0-8596-00fc0b4450f5" width="250"><br />Kaali Lovell (<a href="mailto:student pace email id">kl18422n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/2c008ba9-e42b-4c0e-8791-e1abe871470a" width="250"><br />Tanvi Prakash Gavali (<a href="mailto:student pace email id">tg17504n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/c7125c64-8e26-4ced-92e5-fef84939edb7" width="250"><br />Rakesh Tirumala (<a href="mailto:student pace email id">rt33583n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Bytes/raw/main/Images/Profile%20Images/KaaliProfileImage.JPG" width="250"><br />Kaali Lovell (<a href="mailto:student pace email id">kl18422n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Bytes/raw/main/Images/Profile%20Images/TanviProfileImage.png" width="250"><br />Tanvi Prakash Gavali (<a href="mailto:student pace email id">tg17504n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Bytes/raw/main/Images/Profile%20Images/RakeshProfileImage.png" width="250"><br />Rakesh Tirumala (<a href="mailto:student pace email id">rt33583n@pace.edu</a>)</td>
   </tr>
   <tr>
-    <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/85a03726-5e5b-451f-acef-9ccb7847b8a9" width="250"><br />Pavan Polireddy (<a href="mailto:student pace email id">jp04368n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/37012607-67c5-47a3-9df2-3c0c91fd0e72" width="250"><br />Steve St. Fleur (<a href="mailto:student pace email id">ss79968n@pace.edu</a>)</td>
-    <td align="center" valign="center"><img src="https://github.com/user-attachments/assets/77fd48a1-c5f1-4ebe-9821-1450c5b6bb9e" width="250"><br />Venkat Sai Pallapu (<a href="mailto:student pace email id">vp36147n@pace.edu</a>)</td> 
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Bytes/raw/main/Images/Profile%20Images/PavanProfileImage.png" width="250"><br />Pavan Polireddy (<a href="mailto:student pace email id">jp04368n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Bytes/raw/main/Images/Profile%20Images/SteveProfileImage.png" width="250"><br />Steve St. Fleur (<a href="mailto:student pace email id">ss79968n@pace.edu</a>)</td>
+    <td align="center" valign="center"><img src="https://github.com/htmw/2024F-Bytes/raw/main/Images/Profile%20Images/VenkatProfileImage.png" width="250"><br />Venkat Sai Pallapu (<a href="mailto:student pace email id">vp36147n@pace.edu</a>)</td> 
   </tr>
 </table>
 
@@ -71,24 +71,24 @@ An overview of how you are going to implement this project goes here
 
 ## Presentations (Sprint Reviews)
 ### Sprint 0
-1. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=VNU-7j64LG8) <!--| [Click here to download mp4 file]()-->
-<br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/user-attachments/files/17103759/CS691_Capstone_Sprint0.pdf)
-<br />1b. <a id="raw-url" href="https://github.com/user-attachments/files/17172178/CS691_Capstone_Sprint0.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
+1. [Watch Deliverable 0 Presentation Video](https://www.youtube.com/watch?v=VNU-7j64LG8) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bytes/raw/main/Videos/Presentations/SpeakEZ%20Deliverable%200%20Presentation.mp4)
+<br />1a. [View Deliverable 0 Presentation Slides as PDF](https://github.com/htmw/2024F-Bytes/raw/main/Documents/PowerPoint_Presentations/SpeakEZ%20Deliverable%200%20Presentation.pdf)
+<br />1b. <a id="raw-url" href="https://github.com/htmw/2024F-Bytes/raw/main/Documents/PowerPoint_Presentations/SpeakEZ%20Deliverable%200%20Presentation.pptx">Download Deliverable 0 Presentation Slides as PowerPoint</a>
 
 
 ## Sprint Burndown Charts and Completed Tasks
 ### Sprint 0
 
-1. [Sprint 0 Completed Tasks](https://github.com/user-attachments/assets/fe1d40be-4b16-42ac-99fb-49d3432bb111)
+1. [Sprint 0 Completed Tasks](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Completed_Tasks/SpeakEZ%20Sprint%200%20Completed%20Tasks.jpg)
 
 ## Retrospectives
 ### Sprint 0
 
-1. [Watch Deliverable 0 Retrospective Video](https://www.youtube.com/watch?v=M4Yp9ZFU2RU) <!--| [Click here to download mp4 file]()-->
+1. [Watch Deliverable 0 Retrospective Video](https://www.youtube.com/watch?v=M4Yp9ZFU2RU) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bytes/raw/main/Videos/Retrospectives/SpeakEZ%20Deliverable%200%20Retrospective.mp4)
 
 ## Team Working Agreement
 
-[Team Working Agreement as PDF](https://github.com/user-attachments/files/17091596/CS.691-.Team.Agreement.pdf) | <a id="raw-url" href="https://github.com/user-attachments/files/17091600/CS.691-.Team.Agreement.docx">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement as PDF](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Team_Agreement/SpeakEZ%20Team%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bytes/raw/main/Documents/Team_Agreement/SpeakEZ%20Team%20Agreement.docx">Download Team Working Agreement as Word Document</a>
 
 
 ***
