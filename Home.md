@@ -5,7 +5,7 @@ Welcome to the 2024F-Bytes wiki!
 
 Live Website: Coming Soon.
 <br/>
-<a href="mailto:speakez-bytes@googlegroups.com">Send email to Team Bytes!</a>
+<a href="mailto:speakez-bytes@googlegroups.com">Send an email to Team Bytes!</a>
 ***
 
 # Project Description
