@@ -98,6 +98,12 @@ An overview of how you are going to implement this project goes here
 
 ***
 
+## Sprint Planning
+### Sprint 1
+1. [Watch Deliverable 1 Sprint Planning Video]() | [Click here to download mp4 file](https://github.com/htmw/2024F-Bytes/raw/main/Videos/Sprint%20Planning/Speakez_Sprint_Planning_1.mp4)
+
+***
+
 ## Retrospectives
 ### Sprint 0
 
