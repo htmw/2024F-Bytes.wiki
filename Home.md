@@ -82,7 +82,7 @@ An overview of how you are going to implement this project goes here
 1. [Watch Deliverable 1 Presentation Video]() | [Click here to download mp4 file]()
 <br />1a. [View Deliverable 1 Presentation Slides as PDF]()
 <br />1b. <a id="raw-url" href="">Download Deliverable 0 Presentation Slides as PowerPoint</a>
-<br />1c. [Watch Sprint 1 Demo]() | [Click here to download mp4 file]()
+<br />1c. [Watch Sprint 1 Demo]() | [Click here to download mp4 file](https://github.com/htmw/2024F-Bytes/raw/main/Videos/Demos/Speakez%20Demo%20Sprint%201.mp4)
 <br />1d. [Sprint 1 Front-End Source Code]() | [Sprint 1 Back-End Source Code]()
 
 ***
