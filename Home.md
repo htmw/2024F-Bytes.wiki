@@ -37,7 +37,7 @@ Our project will be an AI-integrated web application to help users communicate a
 ## Brainstorming Design
 
 <img src="https://github.com/htmw/2024F-Bytes/raw/main/Images/SpeakezUI/Speakez%20MVP%20Design%20Main.png" width="500">
-<img src="https://github.com/htmw/2024F-Bytes/raw/main/Images/SpeakezUI/Speakez%20MVP%20Design%20Settings.png" width="514">
+<img src="https://github.com/htmw/2024F-Bytes/raw/main/Images/SpeakezUI/Speakez%20MVP%20Design%20Settings.png" width="500">
 
 ***
 
