@@ -112,7 +112,7 @@ Our project will be an AI-integrated web application to help users communicate a
 
 ### Sprint 1
 
-1. [Watch Deliverable 1 Retrospective Video]() | [Click here to download mp4 file]()
+1. [Watch Deliverable 1 Retrospective Video]() | [Click here to download mp4 file](https://github.com/htmw/2024F-Bytes/raw/main/Videos/Retrospectives/Speakez%20Sprint%201%20Retrospective%20Video.mp4)
 
 ***
 
