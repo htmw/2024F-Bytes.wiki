@@ -155,4 +155,4 @@ Our project will be an AI-integrated web application to help users communicate a
 
 ## Application Test Cases
 ### Sprint 1
-[View Application Test Cases as PDF]() | <a id="raw-url" href="">Download Application Test Cases as Excel Workbook</a>
+[View Application Test Cases as PDF](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Test_Cases/Speakez%20Sprint%201%20Test%20Cases.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bytes/raw/main/Documents/Test_Cases/Speakez%20Sprint%201%20Test%20Cases.xlsx">Download Application Test Cases as Excel Workbook</a>
