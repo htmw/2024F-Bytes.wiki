@@ -36,7 +36,8 @@ Our project will be an AI-integrated web application to help users communicate a
 # Project Design
 ## Brainstorming Design
 
-An overview of how you are going to implement this project goes here
+<img src="https://github.com/htmw/2024F-Bytes/raw/main/Images/SpeakezUI/Speakez%20MVP%20Design%20Main.png" width="500">
+<img src="https://github.com/htmw/2024F-Bytes/raw/main/Images/SpeakezUI/Speakez%20MVP%20Design%20Settings.png" width="514">
 
 ***
 
@@ -94,7 +95,7 @@ An overview of how you are going to implement this project goes here
 
 ### Sprint 1
 
-1. [Sprint 1 Burndown Chart]() | [Sprint 1 Completed Tasks]() 
+1. [Sprint 1 Burndown Chart](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Burndown_Charts/Speakez%20Burndown%20Chart%20Sprint%201.png) | [Sprint 1 Completed Tasks](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Completed_Tasks/Speakez%20Completed%20Tasks%20Sprint%201.png) 
 
 ***
 
@@ -121,17 +122,17 @@ An overview of how you are going to implement this project goes here
 
 ***
 ## Diagrams
-[Conceptual Architecture Diagram]()
+[Conceptual Architecture Diagram](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Diagrams/Speakez%20Architecture%20Diagram.png)
 <br/>
-[Sequence Diagram]()
+[Sequence Diagram](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Diagrams/Speakez%20Sequence%20Diagram.png)
 <br/>
-[Context Diagram]()
+[Context Diagram](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Diagrams/Speakez%20Context%20Diagram.png)
 <br/>
-[ER Diagram]()
+[ER Diagram](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Diagrams/Speakez%20ER%20Diagram.png)
 <br/>
-[State Diagram]()
+[State Diagram](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Diagrams/Speakez%20State%20Diagram.png)
 <br/>
-[Class Diagram]()
+[Class Diagram](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Diagrams/Speakez%20Class%20Diagram.png)
 
 ***
 
