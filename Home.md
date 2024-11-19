@@ -90,7 +90,7 @@ Our project will be an AI-integrated web application to help users communicate a
 1. [Watch Sprint 1 Presentation Video](https://www.youtube.com/watch?v=htK95bHj8xs) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bytes/raw/main/Videos/Presentations/Speakez%20Sprint%201%20Presentation%20Video.mp4)
 <br />1a. [View Sprint 1 Presentation Slides as PDF](https://github.com/htmw/2024F-Bytes/raw/main/Documents/PowerPoint_Presentations/Speakez%20Sprint%201%20Presentation.pdf)
 <br />1b. <a id="raw-url" href="https://github.com/htmw/2024F-Bytes/raw/main/Documents/PowerPoint_Presentations/Speakez%20Sprint%201%20Presentation.pptx">Download Sprint 1 Presentation Slides as PowerPoint</a>
-<br />1c. [Watch Sprint 1 Demo](https://www.youtube.com/watch?v=SH0HSudEFfc) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bytes/raw/main/Videos/Demos/Speakez%20Demo%20Sprint%201.mp4)
+<br />1c. [Watch Sprint 1 Demo](https://youtu.be/h0sAWN_wsLw) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bytes/raw/main/Videos/Demos/Speakez%20Demo%20Sprint%201.mp4)
 <br />1d. [Sprint 1 Front-End Source Code](https://github.com/htmw/2024F-Bytes/raw/main/Code/speakez/src/components/FileDisplay.jsx) | [Sprint 1 Back-End Source Code](https://github.com/htmw/2024F-Bytes/raw/main/Code/speakez/src/utils/whisper.worker.js)
 
 ### Sprint 2
@@ -119,10 +119,10 @@ Our project will be an AI-integrated web application to help users communicate a
 
 ## Sprint Planning
 ### Sprint 1
-1. [Watch Sprint 1 Sprint Planning Video](https://www.youtube.com/watch?v=8B4zIJbJyHY) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bytes/raw/main/Videos/Sprint%20Planning/Speakez_Sprint_Planning_1.mp4)
+1. [Watch Sprint 1 Sprint Planning Video](https://youtu.be/tZ0OHNky1CI) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bytes/raw/main/Videos/Sprint%20Planning/Speakez_Sprint_Planning_1.mp4)
 
 ### Sprint 2
-2. [Watch Sprint 2 Sprint Planning Video]() | [Click here to download mp4 file]()
+2. [Watch Sprint 2 Sprint Planning Video](https://youtu.be/9PTOeqoqbSg) | [Click here to download mp4 file]()
 
 ***
 
@@ -133,11 +133,11 @@ Our project will be an AI-integrated web application to help users communicate a
 
 ### Sprint 1
 
-1. [Watch Sprint 1 Retrospective Video](https://www.youtube.com/watch?v=RANnmD3Wrd8) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bytes/raw/main/Videos/Retrospectives/Speakez%20Sprint%201%20Retrospective%20Video.mp4)
+1. [Watch Sprint 1 Retrospective Video](https://youtu.be/hIzU5EeTtIk) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bytes/raw/main/Videos/Retrospectives/Speakez%20Sprint%201%20Retrospective%20Video.mp4)
 
 ### Sprint 2
 
-2. [Watch Sprint 2 Retrospective Video]() | [Click here to download mp4 file]()
+2. [Watch Sprint 2 Retrospective Video](https://youtu.be/P9XQl4ceMZs) | [Click here to download mp4 file]()
 
 ***
 
