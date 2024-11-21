@@ -74,7 +74,7 @@ Our project will be an AI-integrated web application to help users communicate a
 
 ## Application Manuals
 ### SpeakEZ Technical Paper
-[View Technical Paper as PDF]() | <a id="raw-url" href="">Download Technical Paper as Word Document</a>
+[View Technical Paper as PDF](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Technical%20Paper/SpeakEZ_Technical_Paper.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bytes/raw/main/Documents/Technical%20Paper/SpeakEZ_Technical_Paper.docx">Download Technical Paper as Word Document</a>
 
 ***
 
@@ -95,9 +95,9 @@ Our project will be an AI-integrated web application to help users communicate a
 
 ### Sprint 2
 2. [Watch Sprint 2 Presentation Video]() | [Click here to download mp4 file]()
-<br />2a. [View Sprint 2 Presentation Slides as PDF]()
-<br />2b. <a id="raw-url" href="">Download Sprint 2 Presentation Slides as PowerPoint</a>
-<br />2c. [Watch Sprint 2 Demo]() | [Click here to download mp4 file]()
+<br />2a. [View Sprint 2 Presentation Slides as PDF](https://github.com/htmw/2024F-Bytes/raw/main/Documents/PowerPoint_Presentations/CS691_Capstone_Sprint2.pdf)
+<br />2b. <a id="raw-url" href="https://github.com/htmw/2024F-Bytes/raw/main/Documents/PowerPoint_Presentations/CS691_Capstone_Sprint2.pptx">Download Sprint 2 Presentation Slides as PowerPoint</a>
+<br />2c. [Watch Sprint 2 Demo](https://www.youtube.com/watch?v=oTpYuV0C4Kc) | [Click here to download mp4 file]()
 <br />2d. [Sprint 2 Front-End Source Code]() | [Sprint 2 Back-End Source Code]()
 
 ***
@@ -113,7 +113,7 @@ Our project will be an AI-integrated web application to help users communicate a
 
 ### Sprint 2
 
-2. [Sprint 2 Burndown Chart]() | [Sprint 2 Completed Tasks]() 
+2. [Sprint 2 Burndown Chart](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Burndown_Charts/Burndown%20Chart%20Sprint%202.png) | [Sprint 2 Completed Tasks]() 
 
 ***
 
@@ -143,7 +143,7 @@ Our project will be an AI-integrated web application to help users communicate a
 
 ## Team Working Agreement
 
-[Team Working Agreement as PDF](https://github.com/htmw/2024F-Bytes/blob/main/Documents/Team_Agreement/Speakez%20Team%20Working%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bytes/raw/main/Documents/Team_Agreement/Speakez%20Team%20Working%20Agreement.docx">Download Team Working Agreement as Word Document</a>
+[Team Working Agreement as PDF](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Team_Agreement/Speakez%20Team%20Working%20Agreement.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bytes/raw/main/Documents/Team_Agreement/Speakez%20Team%20Working%20Agreement.docx">Download Team Working Agreement as Word Document</a>
 
 ***
 ## Diagrams
@@ -175,18 +175,18 @@ Our project will be an AI-integrated web application to help users communicate a
 [View User Stories Spreadsheet as PDF](https://github.com/htmw/2024F-Bytes/raw/main/Documents/User_Stories/SPEAKEZ%20USER%20STORIES%20SPRINT%201.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bytes/raw/main/Documents/User_Stories/SPEAKEZ%20USER%20STORIES%20SPRINT%201.xlsx">Download User Stories as Excel Workbook</a>
 
 ### Sprint 2
-[View User Stories Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories as Excel Workbook</a>
+[View User Stories Spreadsheet as PDF](https://github.com/htmw/2024F-Bytes/raw/main/Documents/User_Stories/SPEAKEZ%20USER%20STORIES%20SPRINT%202.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bytes/raw/main/Documents/User_Stories/SPEAKEZ%20USER%20STORIES%20SPRINT%202.ods">Download User Stories as Excel Workbook</a>
 
 ## Acceptance Criteria
 ### Sprint 1
 [View Acceptance Criteria as PDF](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Acceptance_Criteria/SPEAKEZ%20%20ACCEPTANCE%20CRITERIA%20SPRINT%201.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bytes/raw/main/Documents/Acceptance_Criteria/SPEAKEZ%20%20ACCEPTANCE%20CRITERIA%20SPRINT%201.xlsx">Download Acceptance Criteria as Excel Workbook</a>
 
 ### Sprint 2
-[View Acceptance Criteria as PDF]() | <a id="raw-url" href="">Download Acceptance Criteria as Excel Workbook</a>
+[View Acceptance Criteria as PDF](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Acceptance_Criteria/speakez%20acceptance%20criteria%20sprint%202.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bytes/raw/main/Documents/Acceptance_Criteria/speakez%20acceptance%20criteria%20sprint%202.xlsx">Download Acceptance Criteria as Excel Workbook</a>
 
 ## Application Test Cases
 ### Sprint 1
 [View Application Test Cases as PDF](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Test_Cases/Speakez%20Sprint%201%20Test%20Cases.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bytes/raw/main/Documents/Test_Cases/Speakez%20Sprint%201%20Test%20Cases.xlsx">Download Application Test Cases as Excel Workbook</a>
 
 ### Sprint 2
-[View Application Test Cases as PDF]() | <a id="raw-url" href="">Download Application Test Cases as Excel Workbook</a>
+[View Application Test Cases as PDF](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Test_Cases/SpeakEZ%20Sprint%202%20Test.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bytes/raw/main/Documents/Test_Cases/SpeakEZ%20Sprint%202%20Test.xlsx">Download Application Test Cases as Excel Workbook</a>
