@@ -113,7 +113,7 @@ Our project will be an AI-integrated web application to help users communicate a
 
 ### Sprint 2
 
-2. [Sprint 2 Burndown Chart](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Burndown_Charts/Burndown%20Chart%20Sprint%202.png) | [Sprint 2 Completed Tasks]() 
+2. [Sprint 2 Burndown Chart](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Burndown_Charts/Burndown%20Chart%20Sprint%202.png) | [Sprint 2 Completed Tasks](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Completed_Tasks/Speakez%20Completed%20Tasks%20Sprint%202.png) 
 
 ***
 
@@ -122,7 +122,7 @@ Our project will be an AI-integrated web application to help users communicate a
 1. [Watch Sprint 1 Sprint Planning Video](https://youtu.be/tZ0OHNky1CI) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bytes/raw/main/Videos/Sprint%20Planning/Speakez_Sprint_Planning_1.mp4)
 
 ### Sprint 2
-2. [Watch Sprint 2 Sprint Planning Video](https://youtu.be/9PTOeqoqbSg) | [Click here to download mp4 file]()
+2. [Watch Sprint 2 Sprint Planning Video](https://youtu.be/9PTOeqoqbSg) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bytes/raw/main/Videos/Sprint%20Planning/Speakez%20Sprint%20Planning%20Sprint%202%20mp4.mp4)
 
 ***
 
@@ -137,7 +137,7 @@ Our project will be an AI-integrated web application to help users communicate a
 
 ### Sprint 2
 
-2. [Watch Sprint 2 Retrospective Video](https://youtu.be/P9XQl4ceMZs) | [Click here to download mp4 file]()
+2. [Watch Sprint 2 Retrospective Video](https://youtu.be/P9XQl4ceMZs) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bytes/raw/main/Videos/Retrospectives/Speakez%20Sprint%202%20Retrospective%20mp4.mp4)
 
 ***
 
