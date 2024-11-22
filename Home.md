@@ -94,7 +94,7 @@ Our project will be an AI-integrated web application to help users communicate a
 <br />1d. [Sprint 1 Front-End Source Code](https://github.com/htmw/2024F-Bytes/raw/main/Code/speakez/src/components/FileDisplay.jsx) | [Sprint 1 Back-End Source Code](https://github.com/htmw/2024F-Bytes/raw/main/Code/speakez/src/utils/whisper.worker.js)
 
 ### Sprint 2
-2. [Watch Sprint 2 Presentation Video](https://www.youtube.com/watch?v=HeUoMunylzM) | [Click here to download mp4 file part 1](https://github.com/htmw/2024F-Bytes/raw/main/Videos/Presentations/SpeakEZ%20Sprint%202%20Presentation%20Part%201.mp4) <br /> [Click here to download mp4 file part 2]()
+2. [Watch Sprint 2 Presentation Video](https://www.youtube.com/watch?v=HeUoMunylzM) | [Click here to download mp4 file part 1](https://github.com/htmw/2024F-Bytes/raw/main/Videos/Presentations/SpeakEZ%20Sprint%202%20Presentation%20Part%201.mp4) <br /> [Click here to download mp4 file part 2](https://github.com/htmw/2024F-Bytes/raw/main/Videos/Presentations/SpeakEZ%20Sprint%202%20Presentation%20Part%202.mp4)
 <br />2a. [View Sprint 2 Presentation Slides as PDF](https://github.com/htmw/2024F-Bytes/raw/main/Documents/PowerPoint_Presentations/CS691_Capstone_Sprint2.pdf)
 <br />2b. <a id="raw-url" href="https://github.com/htmw/2024F-Bytes/raw/main/Documents/PowerPoint_Presentations/CS691_Capstone_Sprint2.pptx">Download Sprint 2 Presentation Slides as PowerPoint</a>
 <br />2c. [Watch Sprint 2 Demo](https://www.youtube.com/watch?v=oTpYuV0C4Kc) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bytes/raw/main/SpeakEZ%20Sprint%202%20Demo%20mp4.mp4)
