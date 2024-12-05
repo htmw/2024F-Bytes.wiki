@@ -210,6 +210,9 @@ Our project will be an AI-integrated web application to help users communicate a
 ### Sprint 2
 [View User Stories Spreadsheet as PDF](https://github.com/htmw/2024F-Bytes/raw/main/Documents/User_Stories/SPEAKEZ%20USER%20STORIES%20SPRINT%202.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bytes/raw/main/Documents/User_Stories/SPEAKEZ%20USER%20STORIES%20SPRINT%202.ods">Download User Stories as Excel Workbook</a>
 
+### Sprint 3
+[View User Stories Spreadsheet as PDF]() | <a id="raw-url" href="">Download User Stories as Excel Workbook</a>
+
 ## Acceptance Criteria
 ### Sprint 1
 [View Acceptance Criteria as PDF](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Acceptance_Criteria/SPEAKEZ%20%20ACCEPTANCE%20CRITERIA%20SPRINT%201.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bytes/raw/main/Documents/Acceptance_Criteria/SPEAKEZ%20%20ACCEPTANCE%20CRITERIA%20SPRINT%201.xlsx">Download Acceptance Criteria as Excel Workbook</a>
