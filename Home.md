@@ -75,7 +75,7 @@ Our project will be an AI-integrated web application to help users communicate a
 # SpeakEZ Final Artifacts
 
 ## Final MVP Video
-1. [Watch SpeakEZ MVP Demo Video]() | [Click here to download mp4 file]()
+[Watch SpeakEZ MVP Demo Video]() | [Click here to download mp4 file]()
 
 ## Application Manuals
 
