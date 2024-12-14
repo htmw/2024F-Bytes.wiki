@@ -80,7 +80,7 @@ Our project will be an AI-integrated web application to help users communicate a
 ## Application Manuals
 
 ### User Manual
-[View User Manual as PDF]() | <a id="raw-url" ">Download User Manual as Word Document</a>
+[View User Manual as PDF]() | <a id="raw-url" href="">Download User Manual as Word Document</a>
 
 ### Deployment Manual
 [View Deployment Manual PDF]() | <a id="raw-url" href="">Download Deployment Manual as Word Document</a>
