@@ -116,7 +116,7 @@ Our project will be an AI-integrated web application to help users communicate a
 <br />3d. [Sprint 2 Front-End Source Code](https://github.com/htmw/2024F-Bytes/raw/main/Code/server/app.js) | [Sprint 2 Back-End Source Code](https://github.com/htmw/2024F-Bytes/raw/main/Code/server/helper.py)
 
 ### Sprint 3
-4. [Watch Sprint 3 Presentation Video]() | [Click here to download mp4 file](https://github.com/htmw/2024F-Bytes/raw/main/Videos/Presentations/SpeakEZ%20Presentation%20Sprint%203%20(1).mp4) 
+4. [Watch Sprint 3 Presentation Video](https://www.youtube.com/watch?v=4leg9mSxyJI) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bytes/raw/main/Videos/Presentations/SpeakEZ%20Presentation%20Sprint%203%20(1).mp4) 
 <br />4a. [View Sprint 3 Presentation Slides as PDF](https://github.com/htmw/2024F-Bytes/raw/main/Documents/PowerPoint_Presentations/CS691_Capstone_Presentation.pdf)
 <br />4b. <a id="raw-url" href="https://github.com/htmw/2024F-Bytes/raw/main/Documents/PowerPoint_Presentations/CS691_Capstone_Presentation.pptx">Download Sprint 3 Presentation Slides as PowerPoint</a>
 <br />4c. [Watch MVP Demo](https://www.youtube.com/watch?v=nAyF-Zee4Bg) | [Click here to download mp4 file](https://github.com/htmw/2024F-Bytes/raw/main/Videos/Demos/SpeakEZ_Final_Demo.mp4)
