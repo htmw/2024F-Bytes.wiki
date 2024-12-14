@@ -3,8 +3,6 @@ Welcome to the 2024F-Bytes wiki!
 # SpeakEZ - Pace University Capstone Project
 ![](https://github.com/htmw/2024F-Bytes/raw/main/Images/Logos/SpeakEZ%20Logo.jpg)
 
-Live Website: Coming Soon.
-<br/>
 <a href="mailto:speakez-bytes@googlegroups.com">Send an email to Team Bytes!</a>
 ***
 
