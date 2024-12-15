@@ -89,7 +89,7 @@ Our project will be an AI-integrated web application to help users communicate a
 [View API Documentation as PDF](https://github.com/htmw/2024F-Bytes/blob/main/Documents/API%20Documentation/Speakez%20API%20Documentation.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bytes/raw/main/Documents/API%20Documentation/Speakez%20API%20Documentation.docx">Download API Documentation as Word Document</a>
 
 ### SpeakEZ Technical Paper
-[View Technical Paper as PDF](https://github.com/htmw/2024F-Bytes/raw/main/Documents/Technical%20Paper/SpeakEZ_Technical_Paper.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bytes/raw/main/Documents/Technical%20Paper/SpeakEZ_Technical_Paper.docx">Download Technical Paper as Word Document</a>
+[View Technical Paper as PDF](https://github.com/htmw/2024F-Bytes/blob/main/Documents/TechnicalPaper/SpeakEZ_Technical_Paper.pdf) | <a id="raw-url" href="https://github.com/htmw/2024F-Bytes/blob/main/Documents/TechnicalPaper/SpeakEZ_Technical_Paper.docx">Download Technical Paper as Word Document</a>
 
 ***
 
